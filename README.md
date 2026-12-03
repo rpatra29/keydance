@@ -106,4 +106,5 @@ permission again.
 
 The bundled SymSpell frequency dictionary contains roughly 80,000 common
 English terms and provides the rankings used to select correction candidates.
-See `Sources/Keydance/Resources/VOCABULARY_ATTRIBUTION.md`.
+See the [vocabulary attribution](Sources/Keydance/Resources/VOCABULARY_ATTRIBUTION.md)
+for the dictionary source and license information.
