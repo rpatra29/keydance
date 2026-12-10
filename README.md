@@ -69,6 +69,8 @@ The runtime combines in-memory text context with timing, pauses, corrections,
 punctuation, shortcuts, navigation, pointer movement, clicks, and scrolling.
 When the exported Core ML model is present, it provides a local signal; a small
 hybrid layer adds sentence-shape evidence before producing the dashboard state.
+If `ml/SessionTextTransformer.mlpackage` is absent at build time, the app uses
+the text-aware fallback instead. The build output reports which path was used.
 The recovered `ContextualAccuracyScorer` transformer also runs locally from a
 native weight resource. It compares completed words with nearby SymSpell
 alternatives and counts only a strong contextual mismatch as a model signal.
