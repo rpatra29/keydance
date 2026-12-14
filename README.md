@@ -85,7 +85,7 @@ proofread truth. Raw text remains in memory only and is never persisted.
 codesign --verify --deep --strict dist/Keydance.app
 ```
 
-The build script creates and signs the runnable app bundle in `dist/`.
+The build script creates and signs the runnable app bundle in `dist/`. To see the bundle’s signing identity, run `codesign -dv --verbose=4 dist/Keydance.app` and look for `Authority` entries or `Signature=adhoc`.
 
 ## Troubleshooting
 
