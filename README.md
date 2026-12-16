@@ -102,7 +102,7 @@ A stable identity can help preserve Input Monitoring access across rebuilds.
 
 Remove Keydance from Input Monitoring and re-add it, or run
 `tccutil reset ListenEvent com.local.Keydance` and relaunch, then grant
-permission again.
+permission again. If you changed the bundle identifier in [`scripts/Info.plist`](scripts/Info.plist), use that identifier in the reset command.
 
 ## Vocabulary
 
