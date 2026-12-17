@@ -98,6 +98,8 @@ The build script uses `CODESIGN_IDENTITY` when provided; otherwise, it selects
 an available Apple Development identity or falls back to ad-hoc signing. To
 choose an identity explicitly, run
 `CODESIGN_IDENTITY="Apple Development: Name (TEAMID)" ./scripts/build-app.sh`.
+Run `security find-identity -v -p codesigning` to list available identities and
+copy the full quoted identity name for `CODESIGN_IDENTITY`.
 A stable identity can help preserve Input Monitoring access across rebuilds.
 
 Remove Keydance from Input Monitoring and re-add it, or run
