@@ -65,6 +65,8 @@ tracking, privacy, history-retention, and data-purge controls.
 
 ## Model and metrics
 
+Local training inputs under `ml/` are ignored by Git by default. The model checkpoint, exported Core ML package, and its metadata are explicit exceptions in [`.gitignore`](.gitignore).
+
 The runtime combines in-memory text context with timing, pauses, corrections,
 punctuation, shortcuts, navigation, pointer movement, clicks, and scrolling.
 When the exported Core ML model is present, it provides a local signal; a small
