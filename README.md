@@ -10,6 +10,8 @@ frequent/flagged words and typing patterns; raw text remains in memory only.
 
 - macOS 14 or later
 - Xcode or the Xcode command-line tools with a Swift 6 toolchain (`swift build`)
+  (check with `swift --version`). The package uses Swift 5 language mode for
+  its executable target, as defined in [`Package.swift`](Package.swift).
 - macOS tools used by [`scripts/build-app.sh`](scripts/build-app.sh): `sips`, `iconutil`, `codesign`, and `security`
 - `xcrun coremlcompiler` to compile `ml/SessionTextTransformer.mlpackage` when that package is present
 - `python3` (standard library only) for [`scripts/convert-contextual-scorer.py`](scripts/convert-contextual-scorer.py)
