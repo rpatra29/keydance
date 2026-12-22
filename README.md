@@ -17,7 +17,8 @@ frequent/flagged words and typing patterns; raw text remains in memory only.
 - `python3` (standard library only) for [`scripts/convert-contextual-scorer.py`](scripts/convert-contextual-scorer.py)
   when `ml/ContextualAccuracyScorer.pt` is present and either newer than
   `Sources/Keydance/Resources/ContextualAccuracyScorer.weights` or that
-  weights file is missing
+  weights file is missing. The converter writes the native weights resource
+  without requiring a PyTorch installation. It does not train the model.
 
 ## Run
 
