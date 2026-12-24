@@ -35,7 +35,7 @@ The recommended path builds and opens a signed macOS app bundle:
 ./scripts/run.sh
 ```
 
-`run.sh` rebuilds the app each time, replacing `dist/Keydance.app`. To reopen
+[`run.sh`](scripts/run.sh) rebuilds the app each time, replacing `dist/Keydance.app`. To reopen
 the existing bundle without rebuilding, run this from the repository directory:
 
 ```sh
