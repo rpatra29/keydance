@@ -29,7 +29,7 @@ git clone https://github.com/rpatra29/keydance.git
 cd keydance
 ```
 
-The recommended path builds and opens a signed macOS app bundle:
+The recommended path builds the `Keydance` executable in release mode, signs the macOS app bundle, and opens it:
 
 ```sh
 ./scripts/run.sh
