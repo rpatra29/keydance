@@ -19,6 +19,8 @@ frequent/flagged words and typing patterns; raw text remains in memory only.
   `Sources/Keydance/Resources/ContextualAccuracyScorer.weights` or that
   weights file is missing. The converter writes the native weights resource
   without requiring a PyTorch installation. It does not train the model.
+  If the checkpoint is absent, the build skips conversion and uses the
+  existing weights file when available.
 
 ## Run
 
